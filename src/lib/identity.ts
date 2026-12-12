@@ -5,6 +5,7 @@ export function artistIdentity(site: URL, lang: Language) {
     '@type': 'Person',
     '@id': new URL('/#artist', site).href,
     name: 'Marian Preoteșescu',
+    alternateName: 'Marian Preotesescu',
     url: new URL('/despre-artist/', site).href,
     image: new URL('/images/marian-preotesescu-avatar.png', site).href,
     jobTitle: lang === 'ro' ? 'Pictor' : 'Painter',

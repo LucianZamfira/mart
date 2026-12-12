@@ -4,6 +4,7 @@ import { resolve } from 'node:path';
 
 export type Language = 'ro' | 'en';
 export interface Translation { ro: string; en: string }
+export type ArtworkDimensions = { height: number; width: number; unit: 'cm' } | { diameter: number; unit: 'cm' };
 export interface ArtworkMetadata {
   file: string;
   slug?: string;
@@ -11,6 +12,7 @@ export interface ArtworkMetadata {
   title?: Translation;
   technique?: Translation;
   collection?: Translation;
+  dimensions?: ArtworkDimensions;
 }
 export interface Artwork {
   slug: string;
@@ -21,8 +23,12 @@ export interface Artwork {
   title: string;
   technique: string;
   collection: string;
+  dimensions?: ArtworkDimensions;
 }
-const entries: ArtworkMetadata[] = metadata;
+const entries: ArtworkMetadata[] = metadata.map(item => {
+  if (item.dimensions && item.dimensions.unit !== 'cm') throw new Error(`Unsupported dimensions unit: ${item.file}`);
+  return { ...item, dimensions: item.dimensions ? { ...item.dimensions, unit: 'cm' as const } : undefined };
+});
 const imageStem = (file: string): string => file.replace(/\.(jpe?g|png|webp|avif)$/i, '');
 
 export function paintingPreview(file: string) {
@@ -64,6 +70,7 @@ export function getArtworks(lang: Language): Artwork[] {
         title: item?.title?.[lang] || file.replace(/\.[^.]+$/, '').replace(/[-_]/g, ' '),
         technique: item?.technique?.[lang] || (lang === 'ro' ? 'Tehnică nespecificată' : 'Unspecified technique'),
         collection: item?.collection?.[lang] || (lang === 'ro' ? 'Atelier' : 'Studio'),
+        dimensions: item?.dimensions,
       };
     });
 }

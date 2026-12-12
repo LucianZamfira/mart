@@ -1,5 +1,124 @@
 [
   {
+    "file": "180504.webp",
+    "title": {
+      "ro": "Floare albă cu accente aurii",
+      "en": "White Flower with Golden Accents"
+    },
+    "collection": {
+      "ro": "Flori",
+      "en": "Flowers"
+    },
+    "slug": "floare-alba-cu-accente-aurii",
+    "description": {
+      "ro": "O floare albă ocupă centrul compoziției, cu petale ample conturate în tonuri închise și accente aurii. Fundalul în nuanțe de gri-albastru, fragmentat de forme geometrice, contrastează cu delicatețea florii.",
+      "en": "A white flower fills the centre of the composition, its broad petals outlined in dark tones and golden accents. A grey-blue background, broken into geometric shapes, contrasts with the flower’s delicacy."
+    },
+    "technique": {
+      "en": "Acrylic on canvas",
+      "ro": "Acrilic pe pânză"
+    }
+  },
+  {
+    "file": "180537.webp",
+    "title": {
+      "ro": "Pe malul aurului",
+      "en": "On the Golden Shore"
+    },
+    "collection": {
+      "ro": "Peisaje marine",
+      "en": "Seascapes"
+    },
+    "slug": "pe-malul-aurului",
+    "description": {
+      "ro": "O barcă de lemn se odihnește la mal, sub un cer în nuanțe de roz, portocaliu și auriu. Reflexiile luminoase și valurile albastre leagă orizontul de nisipul din prim-plan.",
+      "en": "A wooden boat rests on the shore beneath a sky of pink, orange and gold. Shimmering reflections and blue waves connect the horizon with the sand in the foreground."
+    },
+    "technique": {
+      "en": "Acrylic on canvas",
+      "ro": "Acrilic pe pânză"
+    },
+    "dimensions": {
+      "width": 38,
+      "unit": "cm",
+      "height": 38
+    }
+  },
+  {
+    "file": "180644.webp",
+    "title": {
+      "ro": "Maica Domnului cu Pruncul",
+      "en": "Madonna and Child"
+    },
+    "collection": {
+      "ro": "Artă religioasă",
+      "en": "Religious Art"
+    },
+    "slug": "maica-domnului-cu-pruncul",
+    "description": {
+      "ro": "Maica Domnului ține Pruncul adormit la piept, într-o compoziție cu priviri coborâte și gesturi delicate. Aureola aurie și veșmintele în tonuri de verde și ocru se desprind din fundalul violet închis.",
+      "en": "The Virgin Mary holds the sleeping Christ Child close, in a composition of lowered eyes and gentle gestures. A golden halo and garments in green and ochre stand out against a deep violet background."
+    },
+    "technique": {
+      "en": "Acrylic on canvas",
+      "ro": "Acrilic pe pânză"
+    },
+    "dimensions": {
+      "width": 40,
+      "unit": "cm",
+      "height": 60
+    }
+  },
+  {
+    "file": "180750.webp",
+    "title": {
+      "ro": "Marta",
+      "en": "Marta"
+    },
+    "collection": {
+      "ro": "Portrete",
+      "en": "Portraits"
+    },
+    "slug": "marta",
+    "description": {
+      "ro": "Un portret feminin cu privirea îndreptată spre privitor, încadrat de șuvițe de păr întunecat. Tonurile calde ale chipului și gâtului contrastează cu fundalul rece, în nuanțe de gri și albastru.",
+      "en": "A female portrait gazes towards the viewer, framed by strands of dark hair. Warm tones across the face and neck contrast with a cool background of grey and blue."
+    },
+    "technique": {
+      "en": "Acrylic on canvas",
+      "ro": "Acrilic pe pânză"
+    },
+    "dimensions": {
+      "width": 44,
+      "unit": "cm",
+      "height": 60
+    }
+  },
+  {
+    "file": "180901.webp",
+    "title": {
+      "ro": "Valuri în lumină",
+      "en": "Waves in the Light"
+    },
+    "collection": {
+      "ro": "Peisaje marine",
+      "en": "Seascapes"
+    },
+    "slug": "valuri-in-lumina",
+    "description": {
+      "ro": "O compoziție circulară surprinde valuri în tonuri de violet, albastru și verde, sub un cer portocaliu-roșiatic. Spuma albă și reflexiile soarelui conturează mișcarea apei spre prim-plan.",
+      "en": "A circular composition captures waves in violet, blue and green beneath an orange-red sky. White foam and reflections of the sun trace the water’s movement towards the foreground."
+    },
+    "technique": {
+      "en": "Acrylic on canvas",
+      "ro": "Acrilic pe pânză"
+    },
+    "dimensions": {
+      "diameter": 50,
+      "unit": "cm"
+    }
+  },
+  {
     "file": "184740.webp",
     "title": {
       "ro": "Promit ca este ultima",

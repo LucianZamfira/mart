@@ -11,6 +11,10 @@ const works = getArtworks(lang);
 const index = works.findIndex(item => item.slug === artwork.slug);
 const previous = works[index - 1];
 const next = works[index + 1];
+const dimensions = artwork.dimensions;
+const dimensionText = dimensions
+  ? 'diameter' in dimensions ? `${t('Diametru', 'Diameter')} ${dimensions.diameter} cm` : `${dimensions.height} × ${dimensions.width} cm`
+  : undefined;
 const description = artwork.description || t(
   `„${artwork.title}”, pictură de Marian Preoteșescu. Tehnică: ${artwork.technique}. Colecția ${artwork.collection}. Vezi lucrarea și contactează artistul pentru detalii.`,
   `“${artwork.title}”, a painting by Marian Preoteșescu. Technique: ${artwork.technique}. Collection: ${artwork.collection}. View the work and contact the artist for details.`,
@@ -34,6 +38,11 @@ const description = artwork.description || t(
         image: new URL(artwork.image, Astro.site).href,
         creator: { '@id': new URL('/#artist', Astro.site).href },
         artform: ro ? 'Pictură' : 'Painting', artMedium: artwork.technique,
+        ...(dimensions && 'height' in dimensions ? {
+          height: { '@type': 'QuantitativeValue', value: dimensions.height, unitCode: 'CMT' },
+          width: { '@type': 'QuantitativeValue', value: dimensions.width, unitCode: 'CMT' },
+        } : {}),
+        ...(dimensionText ? { size: dimensionText } : {}),
       }}
     />
   </head>
@@ -58,7 +67,7 @@ const description = artwork.description || t(
           <h1 id="artwork-title">{artwork.title}</h1>
           <p class="detail-artist">Marian Preoteșescu</p>
           {artwork.description && <p class="detail-description">{artwork.description}</p>}
-          <dl><div><dt>{t('Tehnică', 'Technique')}</dt><dd>{artwork.technique}</dd></div><div><dt>{t('Colecție', 'Collection')}</dt><dd>{artwork.collection}</dd></div></dl>
+          <dl><div><dt>{t('Tehnică', 'Technique')}</dt><dd>{artwork.technique}</dd></div><div><dt>{t('Colecție', 'Collection')}</dt><dd>{artwork.collection}</dd></div>{dimensions && <div><dt>{'diameter' in dimensions ? t('Dimensiuni', 'Dimensions') : t('Dimensiuni (înălțime × lățime)', 'Dimensions (height × width)')}</dt><dd>{dimensionText}</dd></div>}</dl>
           <a class="button" href={`${home}?artwork=${encodeURIComponent(artwork.slug)}#contact`}>{t('Întreabă despre această lucrare', 'Ask about this artwork')} <span aria-hidden="true">↗</span></a>
           <p class="detail-note">{t('Scrie-ne pentru detalii despre lucrare.', 'Get in touch for details about the artwork.')}</p>
         </section>
