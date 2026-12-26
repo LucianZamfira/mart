@@ -1,5 +1,75 @@
 [
   {
+    "file": "115923.webp",
+    "title": { "ro": "Gânduri la cafea", "en": "Thoughts over Coffee" },
+    "collection": { "ro": "Portrete", "en": "Portraits" },
+    "slug": "ganduri-la-cafea",
+    "description": {
+      "ro": "O femeie cu pălărie violet își sprijină bărbia în mână, lângă o ceașcă așezată pe o masă turcoaz. Nuanțele de albastru și violet ale ținutei contrastează cu fundalul geometric în galben și portocaliu.",
+      "en": "A woman wearing a violet hat rests her chin on her hand beside a cup on a turquoise table. The blue and violet tones of her outfit contrast with a geometric background of yellow and orange."
+    }
+  },
+  {
+    "file": "120017.webp",
+    "title": { "ro": "În lumina apusului", "en": "In the Sunset Light" },
+    "collection": { "ro": "Animale", "en": "Animals" },
+    "slug": "in-lumina-apusului",
+    "description": {
+      "ro": "Un cal cu coamă neagră și o pată albă pe frunte se desprinde dintr-un peisaj cu ierburi înalte. Cerul în nuanțe de galben și portocaliu și soarele coborât spre orizont încadrează compoziția circulară.",
+      "en": "A horse with a black mane and a white marking on its forehead stands amid tall grasses. A yellow-orange sky and a low sun near the horizon frame the circular composition."
+    }
+  },
+  {
+    "file": "120424.webp",
+    "title": { "ro": "Angela", "en": "Angela" },
+    "collection": { "ro": "Artă religioasă", "en": "Religious Art" },
+    "slug": "angela",
+    "description": {
+      "ro": "Un chip feminin cu ochi albaștri privește în sus, încadrat de o aureolă aurie și de aripi în nuanțe de alb și gri. Fundalul întunecat pune în valoare lumina de pe față și accentele aurii ale veșmintelor.",
+      "en": "A blue-eyed female figure looks upwards, framed by a golden halo and wings in shades of white and grey. The dark background highlights the light across her face and the golden accents of her clothing."
+    }
+  },
+  {
+    "file": "120555.webp",
+    "title": { "ro": "Frida Kahlo", "en": "Frida Kahlo" },
+    "collection": { "ro": "Portrete", "en": "Portraits" },
+    "slug": "frida-kahlo",
+    "description": {
+      "ro": "Un portret al Fridei Kahlo realizat de Marian Preoteșescu, cu părul împletit și împodobit cu flori roșii, portocalii și galbene. Cerceii aurii, colierele ample și veșmântul galben completează compoziția, pe un fundal în tonuri de verde și gri.",
+      "en": "A portrait of Frida Kahlo by Marian Preoteșescu, with braided hair adorned with red, orange and yellow flowers. Golden earrings, layered necklaces and a yellow garment complete the composition against a background of green and grey."
+    }
+  },
+  {
+    "file": "130427.webp",
+    "title": { "ro": "Noapte de aur", "en": "Golden Night" },
+    "collection": { "ro": "Peisaje", "en": "Landscapes" },
+    "slug": "noapte-de-aur",
+    "description": {
+      "ro": "Un peisaj nocturn cu munți, brazi și cascade, conturat prin accente aurii pe un fundal întunecat. Luna și stelele luminează scena, iar suprafețele reliefate accentuează stâncile și reflexiile apei.",
+      "en": "A nocturnal landscape of mountains, fir trees and waterfalls, outlined in golden accents against a dark background. The moon and stars illuminate the scene, while raised textures emphasise the rocks and reflections on the water."
+    }
+  },
+  {
+    "file": "130604.webp",
+    "title": { "ro": "Sub luminile nordului", "en": "Under the Northern Lights" },
+    "collection": { "ro": "Peisaje", "en": "Landscapes" },
+    "slug": "sub-luminile-nordului",
+    "description": {
+      "ro": "Lumini verzi și galbene străbat cerul înstelat deasupra unui lac înconjurat de munți. Reflexiile în albastru, turcoaz și violet prelungesc spectacolul cerului pe suprafața liniștită a apei.",
+      "en": "Green and yellow lights sweep across a star-filled sky above a lake surrounded by mountains. Reflections in blue, turquoise and violet carry the spectacle of the sky across the still water."
+    }
+  },
+  {
+    "file": "131603.webp",
+    "title": { "ro": "Mântuitorul nostru", "en": "Our Saviour" },
+    "collection": { "ro": "Artă religioasă", "en": "Religious Art" },
+    "slug": "mantuitorul-nostru",
+    "description": {
+      "ro": "Un portret al Mântuitorului, cu păr lung, barbă și ochi verzi, redat în tonuri calde pe un fundal brun închis. Un contur luminos înconjoară capul, iar veșmintele în verde și ocru completează compoziția.",
+      "en": "A portrait of the Saviour with long hair, a beard and green eyes, rendered in warm tones against a dark brown background. A luminous outline surrounds the head, while garments in green and ochre complete the composition."
+    }
+  },
+  {
     "file": "180504.webp",
     "title": {
       "ro": "Floare albă cu accente aurii",

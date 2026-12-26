@@ -205,7 +205,8 @@ const t = (romanian: string, english: string) => ro ? romanian : english;
       }
       const loadMore = document.querySelector<HTMLButtonElement>('#load-more');
       const moreContainer = document.querySelector<HTMLElement>('.gallery-more');
-      let limit = 6;
+      const initialLimit = 14;
+      let limit = initialLimit;
       function renderGallery() {
         let matched = 0;
         let firstNew: HTMLElement | undefined;
@@ -228,7 +229,7 @@ const t = (romanian: string, english: string) => ro ? romanian : english;
         scheduleGalleryLayout();
         return firstNew;
       }
-      function filter() { limit = 6; renderGallery(); }
+      function filter() { limit = initialLimit; renderGallery(); }
       loadMore?.addEventListener('click', () => {
         limit += 6;
         const firstNew = renderGallery();
