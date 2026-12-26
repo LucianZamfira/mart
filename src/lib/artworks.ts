@@ -30,6 +30,13 @@ const entries: ArtworkMetadata[] = metadata.map(item => {
   return { ...item, dimensions: item.dimensions ? { ...item.dimensions, unit: 'cm' as const } : undefined };
 });
 const imageStem = (file: string): string => file.replace(/\.(jpe?g|png|webp|avif)$/i, '');
+const byFile = new Map<string, number>();
+const byStem = new Map<string, number>();
+entries.forEach(({ file }, index) => {
+  const stem = imageStem(file);
+  if (!byFile.has(file)) byFile.set(file, index);
+  if (!byStem.has(stem)) byStem.set(stem, index);
+});
 
 export function paintingPreview(file: string) {
   const images: typeof __PAINTING_IMAGES__ = import.meta.env.DEV
@@ -56,10 +63,10 @@ export function getArtworks(lang: Language): Artwork[] {
   return [...paintingFiles()]
     .filter(file => /\.(jpe?g|png|webp|avif)$/i.test(file))
     .filter(file => !/^animated-paint\./i.test(file))
-    .sort((a, b) => a.localeCompare(b))
-    .map(file => {
-      const item = entries.find(entry => entry.file === file)
-        || entries.find(entry => imageStem(entry.file) === imageStem(file));
+    .map(file => ({ file, order: byFile.get(file) ?? byStem.get(imageStem(file)) ?? entries.length }))
+    .sort((a, b) => a.order - b.order || a.file.localeCompare(b.file))
+    .map(({ file, order }) => {
+      const item = entries[order];
       const slug = item?.slug || file.replace(/\.[^.]+$/, '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
       return {
         slug,

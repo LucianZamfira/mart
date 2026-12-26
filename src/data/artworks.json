@@ -1,6 +1,18 @@
 [
   {
+    "file": "131603.webp",
+    "technique": { "ro": "Acrilic pe pânză", "en": "Acrylic on canvas" },
+    "title": { "ro": "Mântuitorul nostru", "en": "Our Saviour" },
+    "collection": { "ro": "Artă religioasă", "en": "Religious Art" },
+    "slug": "mantuitorul-nostru",
+    "description": {
+      "ro": "Un portret al Mântuitorului, cu păr lung, barbă și ochi verzi, redat în tonuri calde pe un fundal brun închis. Un contur luminos înconjoară capul, iar veșmintele în verde și ocru completează compoziția.",
+      "en": "A portrait of the Saviour with long hair, a beard and green eyes, rendered in warm tones against a dark brown background. A luminous outline surrounds the head, while garments in green and ochre complete the composition."
+    }
+  },
+  {
     "file": "115923.webp",
+    "technique": { "ro": "Acrilic pe pânză", "en": "Acrylic on canvas" },
     "title": { "ro": "Gânduri la cafea", "en": "Thoughts over Coffee" },
     "collection": { "ro": "Portrete", "en": "Portraits" },
     "slug": "ganduri-la-cafea",
@@ -10,17 +22,33 @@
     }
   },
   {
-    "file": "120017.webp",
-    "title": { "ro": "În lumina apusului", "en": "In the Sunset Light" },
-    "collection": { "ro": "Animale", "en": "Animals" },
-    "slug": "in-lumina-apusului",
+    "file": "180644.webp",
+    "title": {
+      "ro": "Maica Domnului cu Pruncul",
+      "en": "Madonna and Child"
+    },
+    "collection": {
+      "ro": "Artă religioasă",
+      "en": "Religious Art"
+    },
+    "slug": "maica-domnului-cu-pruncul",
     "description": {
-      "ro": "Un cal cu coamă neagră și o pată albă pe frunte se desprinde dintr-un peisaj cu ierburi înalte. Cerul în nuanțe de galben și portocaliu și soarele coborât spre orizont încadrează compoziția circulară.",
-      "en": "A horse with a black mane and a white marking on its forehead stands amid tall grasses. A yellow-orange sky and a low sun near the horizon frame the circular composition."
+      "ro": "Maica Domnului ține Pruncul adormit la piept, într-o compoziție cu priviri coborâte și gesturi delicate. Aureola aurie și veșmintele în tonuri de verde și ocru se desprind din fundalul violet închis.",
+      "en": "The Virgin Mary holds the sleeping Christ Child close, in a composition of lowered eyes and gentle gestures. A golden halo and garments in green and ochre stand out against a deep violet background."
+    },
+    "technique": {
+      "en": "Acrylic on canvas",
+      "ro": "Acrilic pe pânză"
+    },
+    "dimensions": {
+      "width": 40,
+      "unit": "cm",
+      "height": 60
     }
   },
   {
     "file": "120424.webp",
+    "technique": { "ro": "Acrilic pe pânză", "en": "Acrylic on canvas" },
     "title": { "ro": "Angela", "en": "Angela" },
     "collection": { "ro": "Artă religioasă", "en": "Religious Art" },
     "slug": "angela",
@@ -31,6 +59,7 @@
   },
   {
     "file": "120555.webp",
+    "technique": { "ro": "Acrilic pe pânză", "en": "Acrylic on canvas" },
     "title": { "ro": "Frida Kahlo", "en": "Frida Kahlo" },
     "collection": { "ro": "Portrete", "en": "Portraits" },
     "slug": "frida-kahlo",
@@ -41,6 +70,7 @@
   },
   {
     "file": "130427.webp",
+    "technique": { "ro": "Pictură în relief", "en": "Relief painting" },
     "title": { "ro": "Noapte de aur", "en": "Golden Night" },
     "collection": { "ro": "Peisaje", "en": "Landscapes" },
     "slug": "noapte-de-aur",
@@ -51,22 +81,13 @@
   },
   {
     "file": "130604.webp",
+    "technique": { "ro": "Acrilic pe pânză", "en": "Acrylic on canvas" },
     "title": { "ro": "Sub luminile nordului", "en": "Under the Northern Lights" },
     "collection": { "ro": "Peisaje", "en": "Landscapes" },
     "slug": "sub-luminile-nordului",
     "description": {
       "ro": "Lumini verzi și galbene străbat cerul înstelat deasupra unui lac înconjurat de munți. Reflexiile în albastru, turcoaz și violet prelungesc spectacolul cerului pe suprafața liniștită a apei.",
       "en": "Green and yellow lights sweep across a star-filled sky above a lake surrounded by mountains. Reflections in blue, turquoise and violet carry the spectacle of the sky across the still water."
-    }
-  },
-  {
-    "file": "131603.webp",
-    "title": { "ro": "Mântuitorul nostru", "en": "Our Saviour" },
-    "collection": { "ro": "Artă religioasă", "en": "Religious Art" },
-    "slug": "mantuitorul-nostru",
-    "description": {
-      "ro": "Un portret al Mântuitorului, cu păr lung, barbă și ochi verzi, redat în tonuri calde pe un fundal brun închis. Un contur luminos înconjoară capul, iar veșmintele în verde și ocru completează compoziția.",
-      "en": "A portrait of the Saviour with long hair, a beard and green eyes, rendered in warm tones against a dark brown background. A luminous outline surrounds the head, while garments in green and ochre complete the composition."
     }
   },
   {
@@ -85,8 +106,8 @@
       "en": "A white flower fills the centre of the composition, its broad petals outlined in dark tones and golden accents. A grey-blue background, broken into geometric shapes, contrasts with the flower’s delicacy."
     },
     "technique": {
-      "en": "Acrylic on canvas",
-      "ro": "Acrilic pe pânză"
+      "en": "Relief painting",
+      "ro": "Pictură în relief"
     }
   },
   {
@@ -115,28 +136,14 @@
     }
   },
   {
-    "file": "180644.webp",
-    "title": {
-      "ro": "Maica Domnului cu Pruncul",
-      "en": "Madonna and Child"
-    },
-    "collection": {
-      "ro": "Artă religioasă",
-      "en": "Religious Art"
-    },
-    "slug": "maica-domnului-cu-pruncul",
+    "file": "120017.webp",
+    "technique": { "ro": "Acrilic pe pânză", "en": "Acrylic on canvas" },
+    "title": { "ro": "În lumina apusului", "en": "In the Sunset Light" },
+    "collection": { "ro": "Animale", "en": "Animals" },
+    "slug": "in-lumina-apusului",
     "description": {
-      "ro": "Maica Domnului ține Pruncul adormit la piept, într-o compoziție cu priviri coborâte și gesturi delicate. Aureola aurie și veșmintele în tonuri de verde și ocru se desprind din fundalul violet închis.",
-      "en": "The Virgin Mary holds the sleeping Christ Child close, in a composition of lowered eyes and gentle gestures. A golden halo and garments in green and ochre stand out against a deep violet background."
-    },
-    "technique": {
-      "en": "Acrylic on canvas",
-      "ro": "Acrilic pe pânză"
-    },
-    "dimensions": {
-      "width": 40,
-      "unit": "cm",
-      "height": 60
+      "ro": "Un cal cu coamă neagră și o pată albă pe frunte se desprinde dintr-un peisaj cu ierburi înalte. Cerul în nuanțe de galben și portocaliu și soarele coborât spre orizont încadrează compoziția circulară.",
+      "en": "A horse with a black mane and a white marking on its forehead stands amid tall grasses. A yellow-orange sky and a low sun near the horizon frame the circular composition."
     }
   },
   {
